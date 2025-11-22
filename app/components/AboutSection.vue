@@ -15,7 +15,7 @@
                 <!-- Left Column - Image/Illustration -->
                 <div class="relative">
                     <div
-                        class="bg-gradient-to-br from-blue-100 to-blue-50 rounded-2xl p-8 h-96 flex items-center justify-center"
+                        class="bg-linear-to-br from-blue-100 to-blue-50 rounded-2xl p-8 h-96 flex items-center justify-center"
                     >
                         <div class="text-center space-y-6">
                             <UIcon name="i-heroicons-building-office-2" class="w-32 h-32 text-primary mx-auto" />

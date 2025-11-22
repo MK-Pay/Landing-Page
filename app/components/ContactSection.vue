@@ -11,7 +11,7 @@
 
             <div class="grid md:grid-cols-2 gap-12">
                 <!-- Contact Form -->
-                <div class="bg-gradient-to-br from-blue-50 to-white rounded-2xl p-8 shadow-lg">
+                <div class="bg-linear-to-br from-blue-50 to-white rounded-2xl p-8 shadow-lg">
                     <h3 class="text-2xl font-bold text-neutral-900 mb-6">Envie uma Mensagem</h3>
 
                     <form @submit.prevent="handleSubmit" class="space-y-6">
@@ -28,6 +28,7 @@
                                 size="lg"
                                 :required="true"
                                 :disabled="isSubmitting"
+                                class="w-full"
                             />
                         </div>
 
@@ -42,6 +43,7 @@
                                 size="lg"
                                 :required="true"
                                 :disabled="isSubmitting"
+                                class="w-full"
                             />
                         </div>
 
@@ -55,6 +57,7 @@
                                 placeholder="(00) 00000-0000"
                                 size="lg"
                                 :disabled="isSubmitting"
+                                class="w-full"
                             />
                         </div>
 
@@ -71,6 +74,7 @@
                                 size="lg"
                                 :required="true"
                                 :disabled="isSubmitting"
+                                class="w-full"
                             />
                         </div>
 
@@ -83,6 +87,7 @@
                             block
                             :loading="isSubmitting"
                             :disabled="isSubmitting"
+                            class="w-full"
                         >
                             {{ isSubmitting ? 'Enviando...' : 'Enviar Mensagem' }}
                         </UButton>
@@ -168,7 +173,7 @@
                     </div>
 
                     <!-- FAQ Quick Links -->
-                    <div class="bg-gradient-to-br from-primary to-blue-600 rounded-2xl p-8 text-white">
+                    <div class="bg-linear-to-br from-primary to-blue-600 rounded-2xl p-8 text-white">
                         <h4 class="text-xl font-bold mb-4">Precisa de Ajuda Rápida?</h4>
                         <p class="text-blue-100 mb-4">
                             Confira nossa central de ajuda com respostas para as perguntas mais frequentes.

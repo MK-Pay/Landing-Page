@@ -2,17 +2,18 @@
 export default defineNuxtConfig({
     compatibilityDate: '2025-07-15',
     devtools: { enabled: true },
+    css: ['~/assets/css/main.css'],
 
-    modules: ['@nuxt/ui'],
+    modules: ['@nuxt/ui', '@nuxtjs/color-mode'],
 
     components: {
         dirs: ['~/components'],
     },
 
-    alias: {
-        '@': '/',
-        '~': '/',
-    },
+    // alias: {
+    //     '@': '/',
+    //     '~': '/',
+    // },
 
     app: {
         head: {
@@ -56,5 +57,19 @@ export default defineNuxtConfig({
     nitro: {
         compressPublicAssets: true,
         minify: true,
+    },
+    ui: {
+        colorMode: false,
+    },
+    /* https://color-mode.nuxtjs.org/usage/configuration */
+    colorMode: {
+        preference: 'light', // default value of $colorMode.preference
+        fallback: 'light', // fallback value if not system preference found
+        globalName: '__NUXT_COLOR_MODE__',
+        componentName: 'ColorScheme',
+        classPrefix: '',
+        classSuffix: '',
+        storage: 'cookie', // 'localStorage' or 'sessionStorage' or 'cookie'
+        storageKey: 'nuxt-color-mode',
     },
 });

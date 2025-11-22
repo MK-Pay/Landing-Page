@@ -1,5 +1,5 @@
 <template>
-    <section id="home" class="pt-32 pb-20 px-4 bg-gradient-to-br from-blue-50 via-white to-blue-50">
+    <section id="home" class="pt-32 pb-20 px-4 bg-linear-to-br from-blue-50 via-white to-blue-50">
         <div class="container mx-auto">
             <div class="grid md:grid-cols-2 gap-12 items-center">
                 <!-- Left Column - Text Content -->
@@ -53,7 +53,7 @@
                 <!-- Right Column - Visual -->
                 <div class="relative animate-fade-in">
                     <div
-                        class="bg-gradient-to-br from-primary to-blue-600 rounded-2xl p-8 shadow-2xl transform hover:scale-105 transition-transform duration-300"
+                        class="bg-linear-to-br from-primary to-blue-600 rounded-2xl p-8 shadow-2xl transform hover:scale-105 transition-transform duration-300"
                     >
                         <div class="bg-white rounded-xl p-6 space-y-4">
                             <!-- Payment Card Mockup -->

@@ -1,5 +1,5 @@
 <template>
-    <section id="services" class="py-20 px-4 bg-gradient-to-br from-blue-50 via-white to-blue-50">
+    <section id="services" class="py-20 px-4 bg-linear-to-br from-blue-50 via-white to-blue-50">
         <div class="container mx-auto">
             <div class="text-center mb-16">
                 <h2 class="text-4xl md:text-5xl font-bold text-neutral-900 mb-4">
@@ -18,7 +18,7 @@
                     class="bg-white rounded-xl p-8 shadow-lg hover:shadow-2xl transition-all duration-300 hover:-translate-y-2 border border-neutral-100"
                 >
                     <div
-                        class="bg-gradient-to-br from-primary to-blue-600 w-16 h-16 rounded-xl flex items-center justify-center mb-6"
+                        class="bg-linear-to-br from-primary to-blue-600 w-16 h-16 rounded-xl flex items-center justify-center mb-6"
                     >
                         <UIcon :name="service.icon" class="w-8 h-8 text-white" />
                     </div>

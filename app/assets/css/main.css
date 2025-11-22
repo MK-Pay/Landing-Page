@@ -1,4 +1,5 @@
 @import 'tailwindcss';
+@import '@nuxt/ui';
 
 /* Custom animations for scroll effects */
 @keyframes fadeInUp {

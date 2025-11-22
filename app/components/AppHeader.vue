@@ -1,5 +1,5 @@
 <template>
-    <header class="fixed top-0 left-0 right-0 z-50 bg-white/90 backdrop-blur-md shadow-sm">
+    <header class="fixed top-0 left-0 right-0 z-50 bg-white/90 backdrop-blur-md shadow-sm border-b-2 border-green-200">
         <nav class="container mx-auto px-4 py-4">
             <div class="flex items-center justify-between">
                 <!-- Logo -->
@@ -20,17 +20,25 @@
                     </a>
                 </div>
 
+                <ColorModeButton />
+
                 <!-- CTA Button -->
                 <div class="hidden md:block">
-                    <UButton size="lg" color="primary" variant="solid" @click="scrollToSection('contact')">
+                    <UButton
+                        size="lg"
+                        color="primary"
+                        variant="solid"
+                        @click="scrollToSection('contact')"
+                        class="cursor-pointer"
+                    >
                         Começar Agora
                     </UButton>
                 </div>
 
                 <!-- Mobile Menu Button -->
                 <UButton
-                    class="md:hidden"
-                    color="neutral"
+                    class="md:hidden cursor-pointer"
+                    color="primary"
                     variant="ghost"
                     icon="i-heroicons-bars-3"
                     @click="isMobileMenuOpen = !isMobileMenuOpen"
@@ -43,11 +51,14 @@
                     v-for="item in navItems"
                     :key="item.name"
                     :href="item.href"
-                    class="block text-neutral-700 hover:text-primary transition-colors duration-200 font-medium py-2"
+                    class="block text-neutral-700 hover:text-white hover:bg-primary transition-colors duration-200 font-medium py-2 rounded px-3 hover:px-3.5"
                     @click="isMobileMenuOpen = false"
                 >
                     {{ item.name }}
                 </a>
+
+                <ColorModeButton />
+
                 <UButton
                     size="lg"
                     color="primary"

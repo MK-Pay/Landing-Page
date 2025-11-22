@@ -16,7 +16,7 @@
                 <div
                     v-for="(testimonial, index) in testimonials"
                     :key="index"
-                    class="bg-gradient-to-br from-blue-50 to-white rounded-xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 border border-neutral-100"
+                    class="bg-linear-to-br from-blue-50 to-white rounded-xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 border border-neutral-100"
                 >
                     <!-- Stars Rating -->
                     <div class="flex gap-1 mb-4">
@@ -34,7 +34,7 @@
                     <!-- Author Info -->
                     <div class="flex items-center gap-4 pt-6 border-t border-neutral-200">
                         <div
-                            class="bg-gradient-to-br from-primary to-blue-600 w-12 h-12 rounded-full flex items-center justify-center"
+                            class="bg-linear-to-br from-primary to-blue-600 w-12 h-12 rounded-full flex items-center justify-center"
                         >
                             <span class="text-white font-bold text-lg">
                                 {{ testimonial.name.charAt(0) }}
@@ -50,7 +50,7 @@
             </div>
 
             <!-- Stats Section -->
-            <div class="mt-20 bg-gradient-to-r from-primary to-blue-600 rounded-2xl p-12 text-white">
+            <div class="mt-20 bg-linear-to-r from-primary to-blue-600 rounded-2xl p-12 text-white">
                 <div class="grid md:grid-cols-4 gap-8">
                     <div v-for="(stat, index) in stats" :key="index" class="text-center">
                         <p class="text-5xl font-bold mb-2">{{ stat.value }}</p>

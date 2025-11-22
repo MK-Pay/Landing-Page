@@ -16,37 +16,46 @@
                             href="https://facebook.com"
                             target="_blank"
                             rel="noopener noreferrer"
-                            class="bg-neutral-800 hover:bg-primary p-2 rounded-lg transition-colors duration-200"
+                            class="bg-neutral-800 text-primary hover:text-white hover:bg-primary px-2 py-2 rounded-lg transition-colors duration-200 border border-primary flex justify-around content-center align-center"
                             aria-label="Facebook"
                         >
-                            <UIcon name="i-heroicons-share" class="w-5 h-5" />
+                            <UIcon name="tabler-brand-facebook" class="w-5 h-5" />
+                        </a>
+                        <a
+                            href="https://github.com"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="bg-neutral-800 text-primary hover:text-white hover:bg-primary px-2 py-2 rounded-lg transition-colors duration-200 border border-primary flex justify-around content-center align-center"
+                            aria-label="Github"
+                        >
+                            <UIcon name="tabler-brand-github" class="w-5 h-5" />
                         </a>
                         <a
                             href="https://instagram.com"
                             target="_blank"
                             rel="noopener noreferrer"
-                            class="bg-neutral-800 hover:bg-primary p-2 rounded-lg transition-colors duration-200"
+                            class="bg-neutral-800 text-primary hover:text-white hover:bg-primary px-2 py-2 rounded-lg transition-colors duration-200 border border-primary flex justify-around content-center align-center"
                             aria-label="Instagram"
                         >
-                            <UIcon name="i-heroicons-camera" class="w-5 h-5" />
+                            <UIcon name="tabler-brand-instagram" class="w-5 h-5" />
                         </a>
                         <a
                             href="https://linkedin.com"
                             target="_blank"
                             rel="noopener noreferrer"
-                            class="bg-neutral-800 hover:bg-primary p-2 rounded-lg transition-colors duration-200"
+                            class="bg-neutral-800 text-primary hover:text-white hover:bg-primary px-2 py-2 rounded-lg transition-colors duration-200 border border-primary flex justify-around content-center align-center"
                             aria-label="LinkedIn"
                         >
-                            <UIcon name="i-heroicons-briefcase" class="w-5 h-5" />
+                            <UIcon name="i-tabler-brand-linkedin" class="w-5 h-5" />
                         </a>
                         <a
                             href="https://twitter.com"
                             target="_blank"
                             rel="noopener noreferrer"
-                            class="bg-neutral-800 hover:bg-primary p-2 rounded-lg transition-colors duration-200"
+                            class="bg-neutral-800 text-primary hover:text-white hover:bg-primary px-2 py-2 rounded-lg transition-colors duration-200 border border-primary flex justify-around content-center align-center"
                             aria-label="Twitter"
                         >
-                            <UIcon name="i-heroicons-chat-bubble-left-right" class="w-5 h-5" />
+                            <UIcon name="tabler-brand-twitter" class="w-5 h-5" />
                         </a>
                     </div>
                 </div>
@@ -103,6 +112,10 @@
 
         <!-- Bottom Bar -->
         <div class="border-t border-neutral-800">
+            <div class="container mx-auto mb-0 py-1 w-full flex justify-around content-center align-center">
+                <ColorModeButton />
+            </div>
+
             <div class="container mx-auto px-4 py-6">
                 <div class="flex flex-col md:flex-row justify-between items-center gap-4">
                     <!-- Copyright -->

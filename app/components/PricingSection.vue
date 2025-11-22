@@ -1,5 +1,5 @@
 <template>
-    <section id="pricing" class="py-20 px-4 bg-gradient-to-br from-blue-50 via-white to-blue-50">
+    <section id="pricing" class="py-20 px-4 bg-linear-to-br from-blue-50 via-white to-blue-50">
         <div class="container mx-auto">
             <div class="text-center mb-16">
                 <h2 class="text-4xl md:text-5xl font-bold text-neutral-900 mb-4">
@@ -18,7 +18,7 @@
                     :class="[
                         'rounded-2xl p-8 transition-all duration-300',
                         plan.featured
-                            ? 'bg-gradient-to-br from-primary to-blue-600 text-white shadow-2xl scale-105 border-4 border-blue-400'
+                            ? 'bg-linear-to-br from-primary to-blue-600 text-white shadow-2xl scale-105 border-4 border-blue-400'
                             : 'bg-white shadow-lg hover:shadow-xl border border-neutral-200',
                     ]"
                 >
